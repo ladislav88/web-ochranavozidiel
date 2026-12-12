@@ -1,0 +1,12 @@
+.grid,.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.card{margin:0;overflow:hidden;padding:0}
+.photo{position:relative;overflow:hidden;aspect-ratio:248/150;background:#24282e}
+.photo img{position:absolute;width:305.65%;max-width:none;height:auto}
+.outside img{left:-44.35%;top:-71.33%}
+.inside img{left:-169.35%;top:-36.67%}
+.caption{padding:1.25rem 1.5rem 1.5rem}
+.prices{margin-top:1.25rem}
+.prices strong{display:block;color:#ff8a43;font-size:clamp(1.65rem,3vw,2.4rem);line-height:1.15;margin:.45rem 0}
+.footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.25rem;margin-top:1.5rem}
+.footer p{max-width:48ch;color:#b9bec7}
+@media(max-width:600px){.grid,.prices{grid-template-columns:1fr}}
