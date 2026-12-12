@@ -23,9 +23,8 @@
 .card {
   position: relative;
   isolation: isolate;
-  display: grid;
-  grid-template-rows: 142px 1fr;
-  min-height: 266px;
+  display: block;
+  min-height: 220px;
   min-width: 0;
   overflow: hidden;
   border: 1px solid #34383f;
@@ -35,7 +34,9 @@
 }
 
 .visual {
-  position: relative;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
   overflow: hidden;
   background: #20252c;
 }
@@ -44,7 +45,8 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(0deg, #171a20 0%, #171a2000 48%);
+  background: linear-gradient(105deg, #101216f5 0%, #101216dc 39%, #10121625 90%),
+    linear-gradient(180deg, #10121638, transparent 75%);
 }
 
 .visual img {
@@ -56,7 +58,9 @@
 }
 
 .copy {
-  padding: 8px 16px 12px;
+  padding: 19px 0 18px 17px;
+  margin-right: 60px;
+  max-width: 260px;
 }
 
 .name {
@@ -78,7 +82,7 @@
 
 .copy p {
   margin: 0;
-  color: #b6bec9;
+  color: #e0e4eb;
   font-size: 13px;
   line-height: 1.4;
 }
