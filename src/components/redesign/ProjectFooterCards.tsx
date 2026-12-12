@@ -27,27 +27,30 @@ const projects = [
 
 export default function ProjectFooterCards() {
   return (
-    <nav aria-label="Ďalšie projekty ALCO.SK" className={styles.grid}>
-      {projects.map(({ name, title, description, href, image }) => (
-        <a key={href} href={href} className={styles.card}>
-          <div className={styles.visual}>
-            <img
-              src={`/footer-projects/${image}.webp`}
-              width={800}
-              height={400}
-              alt=""
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-          <div className={styles.copy}>
-            <span className={styles.name}>{name}</span>
-            <h2>{title}</h2>
-            <p>{description}</p>
-          </div>
-          <span className={styles.arrow} aria-hidden="true"><ArrowUpRight size={20} /></span>
-        </a>
-      ))}
-    </nav>
+    <section className={styles.section}>
+      <h2 id="footer-projects-title" className={styles.heading}>Naše ďalšie projekty</h2>
+      <nav aria-labelledby="footer-projects-title" className={styles.grid}>
+        {projects.map(({ name, title, description, href, image }) => (
+          <a key={href} href={href} className={styles.card}>
+            <div className={styles.visual}>
+              <img
+                src={`/footer-projects/${image}.webp`}
+                width={800}
+                height={400}
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div className={styles.copy}>
+              <span className={styles.name}>{name}</span>
+              <h3>{title}</h3>
+              <p>{description}</p>
+            </div>
+            <span className={styles.arrow} aria-hidden="true"><ArrowUpRight size={20} /></span>
+          </a>
+        ))}
+      </nav>
+    </section>
   );
 }

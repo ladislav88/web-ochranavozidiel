@@ -1,18 +1,31 @@
+.section {
+  max-width: 1200px;
+  margin: 12px auto 0;
+  padding: 22px 0 28px;
+  border-top: 1px solid var(--line);
+}
+
+.section .heading {
+  margin: 0 0 14px;
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: left;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 26px 0 34px;
 }
 
 .card {
   position: relative;
   isolation: isolate;
   display: grid;
-  grid-template-rows: 178px 1fr;
-  min-height: 332px;
+  grid-template-rows: 142px 1fr;
+  min-height: 266px;
   min-width: 0;
   overflow: hidden;
   border: 1px solid #34383f;
@@ -43,12 +56,12 @@
 }
 
 .copy {
-  padding: 10px 20px 20px;
+  padding: 8px 16px 12px;
 }
 
 .name {
   display: block;
-  margin-bottom: 8px;
+  margin-bottom: 5px;
   color: #ffad7e;
   font-size: 11px;
   font-weight: 700;
@@ -56,9 +69,9 @@
   text-transform: uppercase;
 }
 
-.card .copy h2 {
-  margin: 0 0 8px;
-  font-size: clamp(20px, 2vw, 26px);
+.card .copy h3 {
+  margin: 0 0 5px;
+  font-size: clamp(18px, 1.8vw, 22px);
   line-height: 1.15;
   color: #f5f5f2;
 }
@@ -66,8 +79,8 @@
 .copy p {
   margin: 0;
   color: #b6bec9;
-  font-size: 14px;
-  line-height: 1.5;
+  font-size: 13px;
+  line-height: 1.4;
 }
 
 .arrow {
