@@ -18,20 +18,27 @@ export default function ServicePage({service}:{service:keyof typeof serviceConte
     {service==='senzory'&&<>
       <ParkingComparison/>
       <section className={`${styles.pageContainer} ${styles.contentSection}`} aria-labelledby="parking-film">
-        <div className={styles.contentHeading}><h2 id="parking-film">Parkovacie snímače v praxi</h2></div>
-        <video
-          aria-labelledby="parking-film"
-          className="block h-auto w-full rounded-xl bg-black"
-          width={1920}
-          height={1080}
-          poster="/parkovacie-snimace-alco.webp"
-          controls
-          playsInline
-          preload="none"
-        >
-          <source src="/parkovacie-snimace-alco.mp4" type="video/mp4"/>
-          <a href="/parkovacie-snimace-alco.mp4">Stiahnuť video o parkovacích snímačoch</a>
-        </video>
+        <div className="grid items-center gap-6 md:grid-cols-2 md:gap-10">
+          <video
+            aria-labelledby="parking-film"
+            className="block h-auto w-full rounded-xl bg-black"
+            width={1920}
+            height={1080}
+            poster="/parkovacie-snimace-alco.webp"
+            controls
+            playsInline
+            preload="none"
+          >
+            <source src="/parkovacie-snimace-alco.mp4" type="video/mp4"/>
+            <a href="/parkovacie-snimace-alco.mp4">Stiahnuť video o parkovacích snímačoch</a>
+          </video>
+          <div className={styles.contentHeading}>
+            <h2 id="parking-film">Parkovacie snímače v praxi</h2>
+            <p>Vo videu uvidíte, ako snímače reagujú pri cúvaní, a budete počuť ich upozornenie na prekážku.</p>
+            <p><strong>Vonkajšia montáž.</strong> Snímač sa osadí zvonka a okolo neho zostane viditeľný lem.</p>
+            <p><strong>Vnútorná montáž.</strong> Snímač sa upevní zo zadnej strany nárazníka. Spredu je takmer v rovine s jeho povrchom.</p>
+          </div>
+        </div>
       </section>
     </>}
     <InstallationSteps/><FAQ items={data.faq}/><RelatedSolutions current={service}/><ContactOffer service={service}/>
